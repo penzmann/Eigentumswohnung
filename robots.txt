@@ -1,0 +1,6 @@
+# robots.txt — Privatverkauf Wohnung St. Valentin
+User-agent: *
+Allow: /
+
+# TODO Daniel: finale Domain eintragen
+Sitemap: https://DEINE-DOMAIN.at/sitemap.xml

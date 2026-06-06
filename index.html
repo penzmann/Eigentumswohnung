@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6efe3" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#2c2620" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light" />
+  <meta name="author" content="Daniel Penzendorfer" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <title>3-Zimmer-Wohnung kaufen · ca. 70 m² · 4300 St. Valentin · Privatverkauf provisionsfrei</title>
+  <meta name="description" content="Privatverkauf ohne Makler: helle 3-Zimmer-Eigentumswohnung, ca. 70 m² mit 6,25 m² Balkon, absperrbarem Laubengang, Tiefgarage, Keller und Tischlermöbeln in 4300 St. Valentin. Lift, barrierefrei, HWB 54 (Klasse C). Übergabe ab Mai 2027 — früher nach Absprache." />
+
+  <!-- TODO Daniel: finale Domain ersetzen — hier (canonical, og:url, 2× in den strukturierten Daten) + in sitemap.xml und robots.txt. Mit Strg+F nach DEINE-DOMAIN suchen. -->
+  <link rel="canonical" href="https://DEINE-DOMAIN.at/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_AT" />
+  <meta property="og:site_name" content="Eigentumswohnung St. Valentin" />
+  <meta property="og:title" content="Hier war ich gern daheim — 3-Zimmer-Wohnung in St. Valentin" />
+  <meta property="og:description" content="ca. 70 m² · Balkon · absperrbarer Laubengang · Tiefgarage · Keller. Lift & barrierefrei. Privat & provisionsfrei direkt von mir. Übergabe ab Mai 2027." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Heller Wohn-Essbereich der 3-Zimmer-Wohnung in St. Valentin" />
+  <meta property="og:url" content="https://DEINE-DOMAIN.at/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="3-Zimmer-Wohnung · ca. 70 m² · 4300 St. Valentin" />
+  <meta name="twitter:description" content="Privat & provisionsfrei: ca. 70 m², Balkon, Laubengang, Tiefgarage & Keller. Übergabe ab Mai 2027." />
+  <meta name="twitter:image" content="images/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Heller Wohn-Essbereich der 3-Zimmer-Wohnung in St. Valentin" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23bf5d36'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='62' font-weight='600' text-anchor='middle' fill='%23fcf8f0'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png" />
+  <link rel="icon" href="images/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- LCP: Hero-Bild vorab laden (WebP mit JPG-Fallback) -->
+  <link rel="preload" as="image" href="images/Wohnzimmer.webp" type="image/webp" fetchpriority="high" />
+
+  <!-- Lucide-Icons: feste Version für stabile Builds -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Apartment",
+    "name": "3-Zimmer-Eigentumswohnung St. Valentin",
+    "description": "Privatverkauf ohne Makler einer 3-Zimmer-Eigentumswohnung mit rund 70 m², 6,25 m² Balkon, absperrbarem Laubengang, Tiefgarage und Kellerabteil in 4300 St. Valentin, Niederösterreich. Lift, barrierefrei, Baujahr 2002.",
+    "url": "https://DEINE-DOMAIN.at/",
+    "image": ["images/og-image.jpg", "images/Wohnzimmer.jpg", "images/Wohnzimmerverbau.jpg"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Siegfriedstraße 3",
+      "addressLocality": "St. Valentin",
+      "postalCode": "4300",
+      "addressRegion": "Niederösterreich",
+      "addressCountry": "AT"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 48.1758, "longitude": 14.5275 },
+    "numberOfRooms": 3,
+    "floorSize": { "@type": "QuantitativeValue", "value": 70, "unitCode": "MTK" },
+    "yearBuilt": "2002",
+    "petsAllowed": true,
+    "tourBookingPage": "https://DEINE-DOMAIN.at/#kontakt",
+    "numberOfAvailableAccommodationUnits": 1,
+    "availabilityStarts": "2027-05-01",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Balkon (6,25 m²)", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Absperrbarer Laubengang", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Tiefgaragenplatz", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Kellerabteil", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Personenlift", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barrierefrei", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Gasfernwärme", "value": true }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Warum steht kein Preis auf der Seite?", "acceptedAnswer": { "@type": "Answer", "text": "Der faire Preis hängt davon ab, ob du die Möbel übernimmst, das Bad erneuern willst und wann du einziehst. Zur Einordnung: vergleichbare Neubauwohnungen in St. Valentin liegen aktuell bei rund 5.100–5.300 €/m² – ich liege deutlich darunter. Den konkreten Preis besprechen wir persönlich." } },
+      { "@type": "Question", "name": "Wie läuft der Verkauf ohne Makler ab?", "acceptedAnswer": { "@type": "Answer", "text": "Du meldest dich, wir vereinbaren eine Besichtigung. Wenn alles passt, klären wir die Konditionen direkt, holen einen Notar bzw. Vertragserrichter für den Kaufvertrag dazu (in Österreich Pflicht, üblich mit Treuhand) und machen einen Übergabetermin aus. Keine Maklerprovision." } },
+      { "@type": "Question", "name": "Wie groß ist die Wohnung genau?", "acceptedAnswer": { "@type": "Answer", "text": "Laut Plan rund 70 m² Wohnfläche plus 6,25 m² Balkon. Den genauen Nutzwert und alle Unterlagen zeige ich dir bei der Besichtigung." } },
+      { "@type": "Question", "name": "Was ist mit dem Bad?", "acceptedAnswer": { "@type": "Answer", "text": "Ganz offen: Das Bad ist im Originalzustand. Funktional tadellos, optisch könnte man es erneuern. Das habe ich im Preis berücksichtigt – willst du es selbst machen, gibt es einen Abschlag; wenn nicht, ziehst du sofort ein." } },
+      { "@type": "Question", "name": "Warum ist die Übergabe erst 2027?", "acceptedAnswer": { "@type": "Answer", "text": "Ich brauche noch etwas Vorlauf für meinen eigenen Umzug. Früherer Einzug ist nach Absprache möglich." } },
+      { "@type": "Question", "name": "Welche Kaufnebenkosten kommen auf mich zu?", "acceptedAnswer": { "@type": "Answer", "text": "In Österreich üblich: 3,5 % Grunderwerbsteuer, 1,1 % Grundbuch-Eintragungsgebühr sowie Notar-/Treuhandkosten von rund 1–2 %. Es fällt keine Maklerprovision an, weil ich privat verkaufe." } },
+      { "@type": "Question", "name": "Was hat es mit dem Landesdarlehen auf sich?", "acceptedAnswer": { "@type": "Answer", "text": "Es läuft noch ein Wohnbauförderungsdarlehen des Landes Niederösterreich bis 2030, das du zu meist sehr günstigen Konditionen mit übernimmst." } },
+      { "@type": "Question", "name": "Sind Haustiere erlaubt?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Hunde und Katzen sind im Haus problemlos erlaubt, die Hausordnung ist tierfreundlich." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav" aria-label="Hauptnavigation">
+    <div class="nav__bar">
+      <a class="nav__brand" href="#top" aria-label="Zum Seitenanfang">
+        <span class="nav__mark">S</span>
+        <span class="nav__brand-text">
+          <b>Siegfriedstraße&nbsp;3</b>
+          <span>4300 St.&nbsp;Valentin · Privatverkauf</span>
+        </span>
+      </a>
+      <div class="nav__right">
+        <a class="nav__cta" href="#kontakt">Schreib&nbsp;mir</a>
+        <button class="nav__burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== MENÜ ===================== -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Navigationsmenü" hidden>
+    <nav class="menu__nav" aria-label="Seitenbereiche">
+      <a class="menu__link" href="#blick"><span class="menu__num">01</span> Auf einen Blick</a>
+      <a class="menu__link" href="#hallo"><span class="menu__num">02</span> Hallo, ich bin Daniel</a>
+      <a class="menu__link" href="#rundgang"><span class="menu__num">03</span> Rundgang</a>
+      <a class="menu__link" href="#extras"><span class="menu__num">04</span> Gut zu wissen</a>
+      <a class="menu__link" href="#grundriss"><span class="menu__num">05</span> Grundriss</a>
+      <a class="menu__link" href="#graetzl"><span class="menu__num">06</span> Das Grätzl</a>
+      <a class="menu__link" href="#eckdaten"><span class="menu__num">07</span> Eckdaten</a>
+      <a class="menu__link" href="#faq"><span class="menu__num">08</span> Ehrlich gesagt</a>
+      <a class="menu__link" href="#kontakt"><span class="menu__num">09</span> Kontakt</a>
+    </nav>
+    <aside class="menu__aside">
+      <div>
+        <h3>Sag einfach Hallo.</h3>
+        <p>Ruf an, schreib mir oder komm vorbei — wie's dir am besten passt.</p>
+      </div>
+      <dl>
+        <div><dt>Adresse</dt><dd>Siegfriedstraße 3<br />4300 St. Valentin</dd></div>
+        <div><dt>Übergabe</dt><dd>ab Mai 2027<br />früher nach Absprache</dd></div>
+        <div><dt>Direkt</dt><dd><a href="tel:+436641902024" style="color:var(--honey)">+43 664 190 20 24</a></dd></div>
+      </dl>
+    </aside>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero container container--wide" id="top">
+      <div class="hero__grid">
+        <div class="hero__text">
+          <p class="hero__eyebrow"><span class="dot"></span>Privatverkauf · provisionsfrei · 4300 St. Valentin</p>
+          <h1 class="hero__title">
+            Hier war ich<br />gern <em>daheim</em>.
+            <svg class="scribble" viewBox="0 0 320 14" fill="none" aria-hidden="true"><path d="M3 9C60 3 120 3 180 6c40 2 90 3 137-3" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+          </h1>
+          <p class="hero__sub">
+            Eine 3-Zimmer-Wohnung mit rund 70 m², Balkon, Tiefgarage und Keller —
+            mitten in St. Valentin, und doch ruhig. Ich geb sie jetzt privat
+            weiter, ohne Makler und ohne Provision.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="#kontakt"><span>Schreib mir</span><i data-lucide="arrow-right"></i></a>
+            <a class="btn btn--ghost btn--lg" href="#rundgang"><span>Rundgang ansehen</span><i data-lucide="arrow-down"></i></a>
+          </div>
+          <div class="hero__meta">
+            <span><i data-lucide="scan"></i>ca. 70 m²</span>
+            <span><i data-lucide="door-open"></i>3 Zimmer</span>
+            <span><i data-lucide="accessibility"></i>Lift &amp; barrierefrei</span>
+            <span><i data-lucide="car-front"></i>Tiefgarage + Keller</span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__photo">
+            <picture>
+              <source srcset="images/Wohnzimmer.webp" type="image/webp" />
+              <img src="images/Wohnzimmer.jpg" width="1500" height="2000" alt="Heller Wohn-Essbereich mit blauer Couch, Echtholz-Parkett und Blick in die offene Küche" loading="eager" fetchpriority="high" decoding="async" />
+            </picture>
+          </div>
+          <div class="hero__tag">
+            <i data-lucide="handshake"></i>
+            <div><b>Direkt von mir</b><small>ohne Makler, ohne Provision</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AUF EINEN BLICK ===================== -->
+    <section class="section" id="blick">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Auf einen Blick</p>
+          <h2 class="sec-title">Das Wichtigste,<br /><em>ohne Suchen.</em></h2>
+        </header>
+        <div class="glance__grid">
+          <div class="glance reveal"><i data-lucide="scan"></i><b>ca. 70 m²</b><span>3 Zimmer, gut geschnitten</span></div>
+          <div class="glance reveal" data-d="1"><i data-lucide="sun"></i><b>6,25 m²</b><span>Balkon + Laubengang</span></div>
+          <div class="glance reveal" data-d="2"><i data-lucide="building-2"></i><b>3. OG</b><span>mit Lift, barrierefrei</span></div>
+          <div class="glance reveal" data-d="1"><i data-lucide="car-front"></i><b>Tiefgarage</b><span>+ eigenes Kellerabteil</span></div>
+          <div class="glance reveal" data-d="2"><i data-lucide="flame"></i><b>Fernwärme</b><span>keine eigene Therme</span></div>
+          <div class="glance glance--accent reveal" data-d="3"><i data-lucide="calendar-heart"></i><b>ab Mai 2027</b><span>früher? Sag Bescheid.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HALLO / PERSÖNLICH ===================== -->
+    <section class="section section--paper2" id="hallo">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Persönlich</p>
+          <h2 class="sec-title">Hallo, ich bin <em>Daniel</em>.</h2>
+        </header>
+        <div class="hello__grid">
+          <div class="hello__card reveal">
+            <div class="hello__avatar">D</div>
+            <h3>Daniel</h3>
+            <p class="hello__role">Eigentümer — und verkaufe privat</p>
+            <ul class="hello__facts">
+              <li><i data-lucide="badge-percent"></i><span>Ohne Makler — du sparst dir die Provision.</span></li>
+              <li><i data-lucide="message-circle"></i><span>Antwort meist noch am selben Tag.</span></li>
+              <li><i data-lucide="calendar-clock"></i><span>Besichtigung, wann es dir passt — auch abends.</span></li>
+              <li><i data-lucide="key-round"></i><span>Übergabe ab Mai 2027, früher nach Absprache.</span></li>
+            </ul>
+          </div>
+
+          <div class="hello__body">
+            <div class="prose reveal" data-d="1">
+              <p>
+                Ich hab in dieser Wohnung viele Jahre wirklich gern gewohnt. Was sie
+                für mich besonders gemacht hat: die Ruhe, obwohl alles zu Fuß
+                erreichbar ist. Einkaufen ums Eck, mit dem Zug nach Linz oder Wien,
+                am Abend einfach am Balkon sitzen — das ging hier ganz ohne Aufwand.
+              </p>
+              <p>
+                Der Laubengang vor der Tür ist im Sommer fast ein zweiter Raum —
+                Pflanzen, Rad, ein Buch in der Sonne. Im Winter schätze ich den Lift
+                und die warmen, leisen Zimmer. Die Nachbarschaft ist gewachsen,
+                freundlich und ruhig — Familien, Pärchen, Vierbeiner inklusive.
+              </p>
+              <p>
+                Jetzt zieht's mich weiter, und ich verkauf <strong>privat — ohne Makler,
+                ohne Provision, auf Augenhöhe</strong>. Frag mich, was du willst —
+                ich sag dir auch, wo's hakt.
+              </p>
+              <p class="signature">— Daniel</p>
+            </div>
+
+            <aside class="fit reveal" data-d="2">
+              <b>Für wen das gut passt</b>
+              <p>
+                Singles, Paare und Familien mit Kindergarten- oder Schulkindern
+                (alles im Ort). Und durch die komplette Barrierefreiheit auch zum
+                entspannten Wohnen im Alter. Ein Auto braucht man hier ehrlich
+                gesagt kaum.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RUNDGANG ===================== -->
+    <section class="section" id="rundgang">
+      <div class="container">
+        <header class="sec-head sec-head--center reveal">
+          <p class="eyebrow">Rundgang</p>
+          <h2 class="sec-title">Komm rein,<br /><em>schau dich um.</em></h2>
+          <p class="sec-sub">Echte Fotos, nichts geschönt. Tipp zum Vergrößern einfach drauf.</p>
+        </header>
+
+        <div class="tour">
+          <!-- 01 Wohnzimmer -->
+          <article class="room reveal">
+            <figure class="room__media" data-lb data-cap="Wohn-Essbereich mit Raumteiler und Blick in die Küche">
+              <picture><source srcset="images/Wohnzimmer.webp" type="image/webp" /><img src="images/Wohnzimmer.jpg" width="1500" height="2000" alt="Wohn-Essbereich mit blauer Couch, Raumteiler-Regal und offener Küche im Hintergrund" loading="lazy" decoding="async" /></picture>
+              <span class="room__zoom"><i data-lucide="expand"></i></span>
+            </figure>
+            <div class="room__body">
+              <p class="room__num">01</p>
+              <h3 class="room__title">Der Wohn-Essbereich</h3>
+              <p class="room__text">
+                Offen und hell. Das Raumteiler-Regal trennt Wohnen und Essen, ohne
+                den Raum zu schlucken — der Blick geht bis in die Küche. Echtholz-Parkett,
+                viel Tageslicht, Platz für Couch und großen Esstisch.
+              </p>
+              <div class="room__chips"><span>offener Wohn-Essbereich</span><span>viel Tageslicht</span><span>Echtholz-Parkett</span></div>
+            </div>
+          </article>
+
+          <!-- 02 Tischlerverbau -->
+          <article class="room reveal">
+            <figure class="room__media" data-lb data-cap="Maßgefertigter Wohnzimmerverbau aus Nussholz">
+              <picture><source srcset="images/Wohnzimmerverbau.webp" type="image/webp" /><img src="images/Wohnzimmerverbau.jpg" width="1600" height="1200" alt="Maßgefertigter Wohnzimmerverbau aus Nussholz mit Medienwand und langen Sideboards" loading="lazy" decoding="async" /></picture>
+              <span class="room__zoom"><i data-lucide="expand"></i></span>
+            </figure>
+            <div class="room__body">
+              <p class="room__num">02</p>
+              <h3 class="room__title">Möbel vom Tischler</h3>
+              <p class="room__text">
+                Ein Großteil der Möbel ist maßgefertigt und millimetergenau
+                eingepasst — wie dieser Verbau aus Nussholz. Auf Wunsch übernimmst
+                du sie einfach mit; die Ablöse liegt bei 4.000 € und ist komplett optional.
+              </p>
+              <div class="room__chips"><span>maßgefertigt</span><span>auf Wunsch inklusive</span></div>
+            </div>
+          </article>
+
+          <!-- 03 Küche -->
+          <article class="room reveal">
+            <figure class="room__media" data-lb data-cap="Küche in U-Form mit Granit-Arbeitsplatte">
+              <picture><source srcset="images/Küche 1.webp" type="image/webp" /><img src="images/Küche 1.jpg" width="1277" height="1600" alt="Küche in U-Form mit Granit-Arbeitsplatte, Geschirrspüler, Cerankochfeld und Fenster" loading="lazy" decoding="async" /></picture>
+              <span class="room__zoom"><i data-lucide="expand"></i></span>
+            </figure>
+            <div class="room__body">
+              <p class="room__num">03</p>
+              <h3 class="room__title">Die Küche</h3>
+              <p class="room__text">
+                U-Form mit viel Arbeitsfläche und Stauraum, Granit-Arbeitsplatte,
+                Geschirrspüler und Cerankochfeld. Durchs Fenster kommt schönes
+                Tageslicht. Solide und voll funktionsfähig — das Holzdekor ist
+                Geschmackssache, lässt sich aber jederzeit auffrischen.
+              </p>
+              <div class="room__chips"><span>Granit-Arbeitsplatte</span><span>Geschirrspüler</span><span>viel Stauraum</span></div>
+            </div>
+          </article>
+
+          <!-- 04 Schlafen -->
+          <article class="room reveal">
+            <figure class="room__media" data-lb data-cap="Schlafzimmer mit schwebender Tischler-Kommode">
+              <picture><source srcset="images/Schlafzimmer.webp" type="image/webp" /><img src="images/Schlafzimmer.jpg" width="1600" height="1056" alt="Schlafzimmer mit schwebender Kommode aus Nussholz und Blick in den Flur" loading="lazy" decoding="async" /></picture>
+              <span class="room__zoom"><i data-lucide="expand"></i></span>
+            </figure>
+            <div class="room__body">
+              <p class="room__num">04</p>
+              <h3 class="room__title">Schlafen</h3>
+              <p class="room__text">
+                Zwei Schlafräume, beide straßenabgewandt und angenehm ruhig — du
+                hörst nachts eigentlich nur dich selbst. Die schwebende Kommode ist
+                wieder Maßarbeit. Das zweite Zimmer geht auch als Kinder-,
+                Gäste- oder Arbeitszimmer.
+              </p>
+              <div class="room__chips"><span>ruhig gelegen</span><span>2 Schlafräume</span><span>Büro/Kind möglich</span></div>
+            </div>
+          </article>
+
+          <!-- 05 Vorraum -->
+          <article class="room reveal">
+            <figure class="room__media" data-lb data-cap="Großzügiger Vorraum mit Garderobe">
+              <picture><source srcset="images/Vorraum.webp" type="image/webp" /><img src="images/Vorraum.jpg" width="1200" height="1600" alt="Heller, großzügiger Vorraum mit Garderobe und grünem Akzent, Blick in den Flur" loading="lazy" decoding="async" /></picture>
+              <span class="room__zoom"><i data-lucide="expand"></i></span>
+            </figure>
+            <div class="room__body">
+              <p class="room__num">05</p>
+              <h3 class="room__title">Vorraum &amp; Flur</h3>
+              <p class="room__text">
+                Ein richtiger Vorraum zum Ankommen, nicht nur ein enger Gang:
+                Platz für Garderobe und Schuhe, von hier gehst du in alle Zimmer.
+                Macht den Alltag mit Jacke, Tasche und Einkauf einfach leichter.
+              </p>
+              <div class="room__chips"><span>Garderobe</span><span>großzügig</span></div>
+            </div>
+          </article>
+
+          <!-- 06 Laubengang (ehrlich) -->
+          <article class="room room--honest reveal">
+            <figure class="room__media" data-lb data-cap="Absperrbarer, überdachter Laubengang vor der Wohnungstür">
+              <picture><source srcset="images/Laubengang.webp" type="image/webp" /><img src="images/Laubengang.jpg" width="1200" height="1600" alt="Überdachter, absperrbarer Laubengang vor der Wohnungstür mit Blick auf die Straße" loading="lazy" decoding="async" /></picture>
+              <span class="room__zoom"><i data-lucide="expand"></i></span>
+            </figure>
+            <div class="room__body">
+              <p class="room__num">06</p>
+              <h3 class="room__title">Der Laubengang</h3>
+              <p class="room__text">
+                Kein Designbalkon, sondern ein <strong>absperrbarer, überdachter
+                Laubengang</strong> direkt vor der Wohnungstür — und genau das macht
+                ihn so praktisch: Räder, Pflanzen, Kinderwagen, Kram. So viel
+                wettergeschützten Extra-Platz haben die wenigsten Wohnungen. Den
+                eigentlichen Balkon (6,25 m²) gibt's obendrein.
+              </p>
+              <div class="room__chips"><span>absperrbar</span><span>überdacht</span><span>Extra-Stauraum</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Nebenräume -->
+        <div class="mini">
+          <figure class="mini__item reveal" data-lb data-cap="Küche, anderer Blickwinkel mit Tageslicht">
+            <picture><source srcset="images/Küche.webp" type="image/webp" /><img src="images/Küche.jpg" width="1600" height="1200" alt="Küche aus anderer Perspektive mit Spüle, Fenster und Granit-Arbeitsplatte" loading="lazy" decoding="async" /></picture>
+            <figcaption class="mini__cap">Küche · 2. Blick</figcaption>
+          </figure>
+          <figure class="mini__item reveal" data-d="1" data-lb data-cap="Bad mit Dusche, Wanne und Waschmaschinen-Anschluss — im Originalzustand">
+            <picture><source srcset="images/Bad.webp" type="image/webp" /><img src="images/Bad.jpg" width="1050" height="1400" alt="Bad mit Eckdusche, Badewanne, Waschtisch und Waschmaschinen-Anschluss" loading="lazy" decoding="async" /></picture>
+            <figcaption class="mini__cap">Bad · Originalzustand</figcaption>
+          </figure>
+          <figure class="mini__item reveal" data-d="2" data-lb data-cap="Eigener Tiefgaragen-Stellplatz">
+            <picture><source srcset="images/Tiefgarage.webp" type="image/webp" /><img src="images/Tiefgarage.jpg" width="1050" height="1400" alt="Heller Tiefgaragen-Stellplatz, im Kaufpreis enthalten" loading="lazy" decoding="async" /></picture>
+            <figcaption class="mini__cap">Tiefgarage · eigener Platz</figcaption>
+          </figure>
+          <figure class="mini__item reveal" data-d="3" data-lb data-cap="Eigenes, absperrbares Kellerabteil">
+            <picture><source srcset="images/Kellerabteil.webp" type="image/webp" /><img src="images/Kellerabteil.jpg" width="1050" height="1400" alt="Eigenes Kellerabteil mit Holzlatten-Verschlag und Stauraum" loading="lazy" decoding="async" /></picture>
+            <figcaption class="mini__cap">Keller · eigenes Abteil</figcaption>
+          </figure>
+        </div>
+
+        <div style="text-align:center; margin-top: clamp(28px,4vw,44px)">
+          <a class="tlink reveal" href="#kontakt"><span>Mehr Fotos? Schreib mir kurz, ich schicke dir weitere.</span><i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GUT ZU WISSEN ===================== -->
+    <section class="section section--paper2" id="extras">
+      <div class="container">
+        <header class="sec-head sec-head--center reveal">
+          <p class="eyebrow">Gut zu wissen</p>
+          <h2 class="sec-title">Was den Alltag<br /><em>leichter macht.</em></h2>
+        </header>
+        <div class="extras">
+          <article class="xcard xcard--lead reveal">
+            <span class="xcard__icon"><i data-lucide="package"></i></span>
+            <div class="xcard__body">
+              <span class="xcard__tag">im Haus · Erdgeschoss</span>
+              <h3>Post-Paketkasten im Haus</h3>
+              <p>
+                Im Erdgeschoss steht der stationäre Empfangskasten der
+                Österreichischen Post. Deine Pakete landen direkt im Haus —
+                <strong>kein Gang zur Post mehr</strong>, keine verpasste Zustellung,
+                kein Anstellen am Schalter. Klingt nach Kleinigkeit, macht im Alltag
+                aber wirklich was aus.
+              </p>
+            </div>
+          </article>
+          <article class="xcard reveal" data-d="1">
+            <span class="xcard__icon"><i data-lucide="flame"></i></span>
+            <h3>Gasfernwärme</h3>
+            <p>Keine eigene Therme im Haus — nichts zu warten, nichts zu tauschen.</p>
+          </article>
+          <article class="xcard reveal" data-d="2">
+            <span class="xcard__icon"><i data-lucide="accessibility"></i></span>
+            <h3>Lift &amp; barrierefrei</h3>
+            <p>Schwellenarm, breite Türen, mit dem Lift bis vor die Wohnungstür.</p>
+          </article>
+          <article class="xcard reveal" data-d="3">
+            <span class="xcard__icon"><i data-lucide="paw-print"></i></span>
+            <h3>Tierfreundlich</h3>
+            <p>Hund und Katze sind im Haus willkommen — die Hausordnung passt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GRUNDRISS ===================== -->
+    <section class="section" id="grundriss">
+      <div class="container">
+        <header class="sec-head sec-head--center reveal">
+          <p class="eyebrow">Grundriss</p>
+          <h2 class="sec-title">So ist's <em>aufgeteilt</em>.</h2>
+        </header>
+        <div class="plan__grid">
+          <figure class="plan__fig reveal" data-lb data-cap="Grundriss der Wohnung, ca. 70 m² Wohnfläche">
+            <picture><source srcset="images/Grundriss.webp" type="image/webp" /><img src="images/Grundriss.jpg" width="603" height="961" alt="Grundriss: Wohnen, zwei Schlafzimmer, Küche, Vorraum, Flur, Bad, WC und Balkon" loading="lazy" decoding="async" /></picture>
+          </figure>
+          <div class="plan__detail reveal" data-d="1">
+            <ul class="plan__rooms">
+              <li><span>Wohnen</span><b>27,55 m²</b></li>
+              <li><span>Schlafen I</span><b>12,65 m²</b></li>
+              <li><span>Schlafen II</span><b>11,45 m²</b></li>
+              <li><span>Küche</span><b>5,05 m²</b></li>
+              <li><span>Bad</span><b>4,55 m²</b></li>
+              <li><span>Vorraum</span><b>4,00 m²</b></li>
+              <li><span>Flur</span><b>3,15 m²</b></li>
+              <li><span>WC (separat)</span><b>1,70 m²</b></li>
+            </ul>
+            <div class="plan__sum">
+              <span>Wohnfläche gesamt</span>
+              <b>≈ 70 m²</b>
+            </div>
+            <div class="plan__sum">
+              <span>Balkon zusätzlich</span>
+              <b>6,25 m²</b>
+            </div>
+            <p class="plan__note">
+              Maße laut Wohnungsplan. Den Energieausweis und alle Original-Unterlagen
+              zeig ich dir bei der Besichtigung.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GRÄTZL / LAGE ===================== -->
+    <section class="section section--paper2" id="graetzl">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Das Grätzl</p>
+          <h2 class="sec-title">Fast alles<br /><em>ums Eck.</em></h2>
+          <p class="sec-sub">
+            Das Schöne an der Lage: fürs Meiste braucht man kein Auto. Der Bahnhof
+            liegt rund zehn Gehminuten entfernt (fünf mit dem Rad), die A1 drei
+            Kilometer — und der Rest beginnt vor der Haustür.
+          </p>
+        </header>
+
+        <div class="grid-loc">
+          <div class="reveal">
+            <div class="map-wrap">
+              <iframe
+                title="Karte Siegfriedstraße 3, 4300 St. Valentin"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=14.5180%2C48.1700%2C14.5360%2C48.1810&amp;layer=mapnik&amp;marker=48.1755%2C14.5270"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <span class="map-pin" aria-hidden="true"><i></i></span>
+            </div>
+            <div class="addr">
+              <div class="addr__main">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <b>Siegfriedstraße 3</b>
+                  <p>4300 St. Valentin · Niederösterreich</p>
+                </div>
+              </div>
+              <a class="tlink" href="https://www.openstreetmap.org/search?query=Siegfriedstra%C3%9Fe+3%2C+4300+St.+Valentin" target="_blank" rel="noopener"><span>Auf der Karte öffnen</span><i data-lucide="external-link"></i></a>
+            </div>
+          </div>
+
+          <ul class="poi reveal" data-d="1">
+            <li class="poi__item--star"><a href="https://bahnhof.oebb.at/de/niederoesterreich/st-valentin" target="_blank" rel="noopener">
+              <i data-lucide="train-front" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">ÖBB-Bahnhof <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">S-Bahn nach Linz, Wien &amp; Amstetten · Park &amp; Ride</span></span>
+              <span class="poi__dist">800&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://www.menzl-fleischer.at/" target="_blank" rel="noopener">
+              <i data-lucide="beef" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Fleischerei Menzl <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Im Nachbarhaus · günstige Mittagsmenüs, hausgemachte Wurst</span></span>
+              <span class="poi__dist">30&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://share.google/jN1nxyQunEFskABSf" target="_blank" rel="noopener">
+              <i data-lucide="newspaper" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Trafik Hanz <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Im Nachbarhaus · Tabak, Presse, Lotto, Tickets</span></span>
+              <span class="poi__dist">30&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://energyfitness.at/de/studio/st--valentin--langenharterstrasse" target="_blank" rel="noopener">
+              <i data-lucide="dumbbell" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Energy Fitness <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Direkt gegenüber · 24/7-Fitnessstudio</span></span>
+              <span class="poi__dist">50&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://www.raiffeisen.at/noew/region-amstetten/de/privatkunden.html" target="_blank" rel="noopener">
+              <i data-lucide="banknote" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Raiffeisen · Bankomat <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Bargeld rund um die Uhr</span></span>
+              <span class="poi__dist">50&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://www.hoyers.at/" target="_blank" rel="noopener">
+              <i data-lucide="heart-pulse" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Apotheke Hoyer <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Familienapotheke mit Reformhaus</span></span>
+              <span class="poi__dist">200&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://www.sanktvalentin.at/index.php/themen/freizeit/freibad" target="_blank" rel="noopener">
+              <i data-lucide="waves" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Freibad St. Valentin <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Sportbecken, Kinderbereich, Sonnenwiese</span></span>
+              <span class="poi__dist">200&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://valentinum.at/" target="_blank" rel="noopener">
+              <i data-lucide="theater" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Valentinum <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Veranstaltungszentrum · Kabarett, Konzerte, Kultur</span></span>
+              <span class="poi__dist">200&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://www.spar.at/standorte/eurospar-st-valentin-4300-werkstrasse-34" target="_blank" rel="noopener">
+              <i data-lucide="shopping-cart" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Eurospar <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Großer Supermarkt für den täglichen Bedarf</span></span>
+              <span class="poi__dist">400&nbsp;<small>m</small></span></a></li>
+            <li><a href="https://kleestorferbrot.at/fruehstueck-und-cafehaus/" target="_blank" rel="noopener">
+              <i data-lucide="croissant" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Bäckerei Kleestorfer <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Frühstück, frisches Brot, Café-Sitzbereich</span></span>
+              <span class="poi__dist">400&nbsp;<small>m</small></span></a></li>
+            <li><div>
+              <i data-lucide="graduation-cap" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Schule &amp; Kindergarten Langenhart</span><span class="poi__sub"><a href="https://sanktvalentin.at/index.php/aussenstellen/kindergaerten" target="_blank" rel="noopener">Kindergarten</a> · <a href="https://vsstvalentin-werkstrasse.ac.at/" target="_blank" rel="noopener">Volksschule</a> · <a href="https://www.ims-langenhart.at/" target="_blank" rel="noopener">Mittelschule</a></span></span>
+              <span class="poi__dist">800&nbsp;<small>m</small></span></div></li>
+            <li><a href="https://www.gruppenpraxis-st-valentin.at/" target="_blank" rel="noopener">
+              <i data-lucide="stethoscope" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">Gruppenpraxis St. Valentin <i data-lucide="external-link" class="ext"></i></span><span class="poi__sub">Allgemeinmedizin · mehrere Ärzte unter einem Dach</span></span>
+              <span class="poi__dist">800&nbsp;<small>m</small></span></a></li>
+            <li><div>
+              <i data-lucide="route" class="ic"></i>
+              <span class="poi__main"><span class="poi__name">A1 Westautobahn</span><span class="poi__sub">Auffahrt St. Valentin · Linz, Wien, Salzburg</span></span>
+              <span class="poi__dist">3&nbsp;<small>km</small></span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ECKDATEN ===================== -->
+    <section class="section" id="eckdaten">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Eckdaten</p>
+          <h2 class="sec-title">Alle Fakten,<br /><em>schwarz auf weiß.</em></h2>
+        </header>
+        <div class="facts-grid">
+          <ul class="facts reveal">
+            <li><span>Wohnfläche</span><b>ca. 70 m² (lt. Plan)</b></li>
+            <li><span>Zimmer</span><b>3</b></li>
+            <li><span>Balkon</span><b>6,25 m²</b></li>
+            <li class="is-key"><span>Außenbereich</span><b>absperrbarer Laubengang</b></li>
+            <li><span>Stockwerk</span><b>3. OG mit Lift</b></li>
+            <li><span>Baujahr</span><b>2002</b></li>
+            <li><span>Bauweise</span><b>Ziegel-Massiv, barrierefrei</b></li>
+            <li><span>Heizung</span><b>Gasfernwärme · keine Therme</b></li>
+            <li><span>HWB</span><b>54 kWh/m²a · Klasse C</b></li>
+            <li><span>fGEE</span><b>1,15 · Klasse C</b></li>
+            <li><span>Stellplatz</span><b>Tiefgarage inklusive</b></li>
+            <li><span>Keller</span><b>eigenes Abteil, absperrbar</b></li>
+            <li class="is-key"><span>Übergabe</span><b>ab Mai 2027 · früher möglich</b></li>
+            <li><span>Landesdarlehen</span><b>bis 2030 · zur Übernahme</b></li>
+            <li><span>Tischlermöbel</span><b>Ablöse 4.000 € · optional</b></li>
+            <li><span>Verkauf</span><b>privat · provisionsfrei</b></li>
+          </ul>
+
+          <div class="reveal" data-d="1">
+            <div class="aside-card">
+              <div class="energy__head">
+                <span class="lbl"><i data-lucide="zap"></i>Energieausweis</span>
+                <span class="val">HWB <b>54</b> kWh/m²a · fGEE <b>1,15</b></span>
+              </div>
+              <div class="energy__scale" role="img" aria-label="Energieeffizienzklasse C, Skala von A++ bis G">
+                <span class="energy__band energy__band--a2">A++</span>
+                <span class="energy__band energy__band--a1">A+</span>
+                <span class="energy__band energy__band--a">A</span>
+                <span class="energy__band energy__band--b">B</span>
+                <span class="energy__band energy__band--c is-active">C<span class="here">diese Wohnung</span></span>
+                <span class="energy__band energy__band--d">D</span>
+                <span class="energy__band energy__band--e">E</span>
+                <span class="energy__band energy__band--f">F</span>
+                <span class="energy__band energy__band--g">G</span>
+              </div>
+              <p class="energy__note"><i data-lucide="file-check-2"></i><span>Gültiger Energieausweis liegt vor und wird beim Kauf übergeben (Vorlagepflicht gemäß EAVG 2012).</span></p>
+            </div>
+
+            <div class="coffee">
+              <i data-lucide="coffee" class="cup"></i>
+              <h3>Lieber bei einem Kaffee?</h3>
+              <p>Den Preis und alles Weitere besprechen wir am liebsten persönlich — telefonisch oder direkt vor Ort.</p>
+              <a class="btn btn--on-dark" href="#kontakt"><span>Kontakt aufnehmen</span><i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section--paper2" id="faq">
+      <div class="container container--narrow">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Ehrlich gesagt</p>
+          <h2 class="sec-title">Was du <em>fragen</em> würdest.</h2>
+        </header>
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary><span>Warum steht kein Preis auf der Seite?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Weil der faire Preis davon abhängt, ob du die Möbel übernimmst, ob du das Bad erneuern willst und wann du einziehst. Zur Einordnung: vergleichbare <strong>Neubauwohnungen in St. Valentin liegen aktuell bei rund 5.100–5.300 €/m²</strong> — ich liege deutlich darunter. Den konkreten Preis besprechen wir dann persönlich.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Wie läuft der Verkauf ohne Makler ab?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Ganz unkompliziert: Du meldest dich, wir vereinbaren eine Besichtigung, du schaust dir alles in Ruhe an. Wenn's passt, klären wir die Konditionen direkt, holen einen <strong>Notar bzw. Vertragserrichter</strong> für den Kaufvertrag dazu (in Österreich Pflicht, üblich mit Treuhand) und machen einen Übergabetermin aus. Keine Provision, keine Versteckspielchen.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Wie groß ist die Wohnung genau?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Laut Wohnungsplan <strong>rund 70 m² Wohnfläche</strong> plus 6,25 m² Balkon. Den genauen Nutzwert und alle Original-Unterlagen zeige ich dir bei der Besichtigung — da kannst du alles selbst nachsehen.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Was ist mit dem Bad?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Ganz offen: Das Bad ist noch im <strong>Originalzustand</strong>. Funktional tadellos, optisch könnte man es erneuern. Das habe ich im Preis schon berücksichtigt — willst du es selbst machen, gibt's einen Abschlag. Wenn nicht, ziehst du sofort ein. Sag mir, was dir lieber ist.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Warum ist die Übergabe erst 2027?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Ich wohne noch selbst hier und brauche etwas Vorlauf für meinen eigenen Umzug. <strong>Früherer Einzug ist nach Absprache möglich</strong> — sag mir einfach, wann du gern übernehmen möchtest, und wir schauen, was geht.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Welche Kaufnebenkosten kommen auf mich zu?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>In Österreich üblich: <strong>3,5 % Grunderwerbsteuer</strong> und <strong>1,1 % Grundbuch-Eintragungsgebühr</strong> vom Kaufpreis, dazu Vertragserrichtung/Notar und Treuhand (rund 1–2 %). Die <strong>Maklerprovision entfällt komplett</strong> — das spart dir typischerweise 3 % plus USt.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Was hat es mit dem Landesdarlehen auf sich?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Es läuft noch ein Wohnbauförderungsdarlehen des Landes Niederösterreich <strong>bis 2030</strong>. Das übernimmst du mit — typischerweise zu sehr günstigen Konditionen. Alle Unterlagen zeig ich dir bei der Besichtigung.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Wie hoch sind die Betriebskosten?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Im ortsüblichen Rahmen einer gepflegten Anlage mit Lift. Geheizt wird über die wartungsarme Gasfernwärme (keine eigene Therme). Die genaue, aktuelle Aufstellung inklusive Rücklage zeig ich dir transparent bei der Besichtigung.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Kann ich die Tischlermöbel übernehmen?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Ja, klar. Ein Großteil der Möbel ist Maßanfertigung, sauber eingepasst und in top Zustand. Die Ablöse beträgt <strong>4.000 € — komplett optional</strong>. Du kannst sie übernehmen oder eigene mitbringen, ganz wie du magst.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Kann ich mehrmals besichtigen?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Selbstverständlich. So eine Entscheidung trifft niemand beim ersten Termin — und ich würde dich auch nie drängen. Komm mit Familie, Architekt, Sachverständigem oder Schwiegermutter — was immer du brauchst, um sicher zu sein.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span>Sind Haustiere erlaubt?</span><span class="faq__toggle"><i data-lucide="plus"></i></span></summary>
+            <div class="faq__a"><p>Ja. Hunde und Katzen sind im Haus problemlos erlaubt — die Hausordnung ist tierfreundlich. Es leben bereits Familien mit Vierbeinern friedlich im Haus.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KONTAKT ===================== -->
+    <section class="section section--dark" id="kontakt">
+      <div class="container">
+        <header class="sec-head sec-head--center reveal">
+          <p class="eyebrow">Kontakt</p>
+          <h2 class="sec-title">Neugierig geworden?<br /><em>Reden wir.</em></h2>
+          <p class="sec-sub" style="color:var(--on-dark-mut)">Schreib mir kurz — ich schick dir weitere Fotos, beantworte alles und wir machen einen Termin aus. So einfach wie möglich.</p>
+        </header>
+        <div class="contact__cards">
+          <a class="cc reveal" href="tel:+436641902024">
+            <span class="cc__icon"><i data-lucide="phone"></i></span>
+            <p class="cc__label">Anrufen</p>
+            <p class="cc__value">+43 664 190 20 24</p>
+            <p class="cc__desc">Mo–So · 8–20 Uhr</p>
+          </a>
+          <a class="cc reveal" data-d="1" href="https://wa.me/436641902024?text=Hallo%20Daniel%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Wohnung%20in%20St.%20Valentin." target="_blank" rel="noopener">
+            <span class="cc__icon"><i data-lucide="message-circle"></i></span>
+            <p class="cc__label">WhatsApp</p>
+            <p class="cc__value">+43 664 190 20 24</p>
+            <p class="cc__desc"><span class="dot"></span>Meist die schnellste Antwort</p>
+          </a>
+          <a class="cc reveal" data-d="2" href="mailto:Daniel.Penzendorfer@icloud.com?subject=Anfrage%20Wohnung%20St.%20Valentin">
+            <span class="cc__icon"><i data-lucide="mail"></i></span>
+            <p class="cc__label">E-Mail</p>
+            <p class="cc__value cc__value--sm">Daniel.Penzendorfer@icloud.com</p>
+            <p class="cc__desc">Antwort in der Regel am selben Tag</p>
+          </a>
+          <a class="cc reveal" data-d="3" href="https://www.instagram.com/penzmann/" target="_blank" rel="noopener">
+            <span class="cc__icon"><i data-lucide="instagram"></i></span>
+            <p class="cc__label">Instagram</p>
+            <p class="cc__value">@penzmann</p>
+            <p class="cc__desc">auch per DM erreichbar</p>
+          </a>
+        </div>
+        <p class="contact__note"><i data-lucide="info"></i><span>Auf Instagram poste ich <strong>keine Fotos der Wohnung</strong> — Anfragen gern einfach per Direktnachricht.</span></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <b>Siegfriedstraße 3</b>
+          <span>ca. 70 m² · 3 Zimmer · 4300 St. Valentin</span>
+        </div>
+        <p class="footer__claim">Direkt von mir, mit Handschlag statt Hochglanz.</p>
+      </div>
+
+      <details>
+        <summary>Impressum &amp; Rechtliches</summary>
+        <p>
+          Daniel Penzendorfer<br />
+          Siegfriedstraße 3 · 4300 St. Valentin, Österreich<br />
+          <a href="tel:+436641902024">+43 664 190 20 24</a> · <a href="mailto:Daniel.Penzendorfer@icloud.com">Daniel.Penzendorfer@icloud.com</a><br /><br />
+          Privater Verkauf · keine unternehmerische Tätigkeit gemäß § 5 ECG. Alle Angaben nach bestem Wissen, ohne Gewähr; maßgeblich sind die Original-Unterlagen und der Kaufvertrag.
+        </p>
+      </details>
+
+      <div class="footer__base">
+        <span>© 2026 · Privatverkauf · Siegfriedstraße 3, 4300 St. Valentin</span>
+        <a href="#top" class="footer__totop">Nach oben <i data-lucide="arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA (mobil) -->
+  <a class="fab" id="fab" href="#kontakt" aria-label="Kontakt aufnehmen"><i data-lucide="message-circle"></i><span>Schreib mir</span></a>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Bildvorschau">
+    <button class="lightbox__btn lightbox__close" id="lb-close" aria-label="Schließen"><i data-lucide="x"></i></button>
+    <button class="lightbox__btn lightbox__prev" id="lb-prev" aria-label="Vorheriges Bild"><i data-lucide="chevron-left"></i></button>
+    <button class="lightbox__btn lightbox__next" id="lb-next" aria-label="Nächstes Bild"><i data-lucide="chevron-right"></i></button>
+    <figure class="lightbox__figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <div class="lightbox__counter"><span id="lb-cur">1</span> / <span id="lb-total">1</span></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
